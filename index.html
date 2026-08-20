@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidralac-Whey | Bebida Hidratante de Lactosuero</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandDeep: '#2C3E50',
+                        brandAccent: '#E67E22',
+                        brandYellow: '#F39C12',
+                        brandMuted: '#34495E',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- Header / Navigation -->
+    <header class="bg-brandDeep text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl">🍊</span>
+                <span class="text-xl font-bold tracking-wider">HIDRALAC-WHEY</span>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm font-semibold">
+                <a href="#inicio" class="hover:text-brandAccent transition">Inicio</a>
+                <a href="#producto" class="hover:text-brandAccent transition">El Producto</a>
+                <a href="#formula" class="hover:text-brandAccent transition">Fórmula</a>
+                <a href="#impacto" class="hover:text-brandAccent transition">Impacto Ecológico</a>
+                <a href="#equipo" class="hover:text-brandAccent transition">Nosotros</a>
+            </nav>
+            <a href="#contacto" class="bg-brandAccent text-white px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider hover:bg-orange-600 transition shadow">
+                Probar Ahora
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative bg-gradient-to-r from-brandDeep to-brandMuted text-white py-20 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 text-center md:text-left">
+                <span class="bg-brandAccent text-white text-xs uppercase font-extrabold px-3 py-1 rounded-full tracking-widest">
+                    Innovación Agroindustrial - Sotaquirá 2026
+                </span>
+                <h1 class="text-4xl md:text-5xl font-black leading-tight">
+                    La energía de la leche, la frescura del maracuyá.
+                </h1>
+                <p class="text-lg text-gray-300">
+                    Bebida hidratante refrescante elaborada a partir de lactosuero bovino y zumo de maracuyá. El equilibrio ideal de electrólitos, carbohidratos y proteínas naturales para tu bienestar.
+                </p>
+                <div class="pt-4 flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                    <a href="#formula" class="bg-brandAccent hover:bg-orange-600 text-white font-bold px-6 py-3 rounded-lg text-center shadow-lg transition">
+                        Ver Tabla Nutricional
+                    </a>
+                    <a href="#producto" class="bg-transparent border border-white hover:bg-white hover:text-brandDeep text-white font-bold px-6 py-3 rounded-lg text-center transition">
+                        Conocer Más
+                    </a>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <!-- Product Image Mockup Card -->
+                <div class="bg-white p-4 rounded-2xl shadow-2xl text-gray-800 max-w-xs transform rotate-2 hover:rotate-0 transition duration-300 border border-gray-100">
+                    <div class="bg-orange-100 rounded-xl overflow-hidden mb-4 relative">
+                        <img src="https://lh3.googleusercontent.com/notebooklm/AKYWMX_Rq3dtPs-Pg1lHWssiLEQL6QWCwya5uWubWb3bXO1xQUAZj6kthmH47ZKaZ63-JQzaNl3e46QJFuVqer7WTT-IDXx9mhXSr4-ROL5AU0fNUQ0ujMtwvyVxMMNRKElcVvYe1NXDvq3QuTNu94GeER16UNIvXA" alt="Hidralac-Whey Botella" class="w-full h-64 object-cover">
+                        <span class="absolute top-2 right-2 bg-brandDeep text-white text-[10px] font-bold px-2 py-0.5 rounded">330 ml</span>
+                    </div>
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-extrabold text-lg">Hidralac-Whey</h3>
+                        <span class="text-brandAccent font-bold text-lg">$2.500 COP</span>
+                    </div>
+                    <p class="text-xs text-gray-500 mb-4">Amarillo verdoso translúcido, textura ligera y delicioso aroma natural.</p>
+                    <a href="#contacto" class="block text-center w-full bg-brandDeep text-white py-2 rounded-lg text-sm font-bold hover:bg-slate-700 transition">
+                        Pedir en Planta Frulac
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Section -->
+    <section id="producto" class="py-16 px-4 bg-white">
+        <div class="max-w-4xl mx-auto space-y-12">
+            <div class="text-center space-y-4">
+                <h2 class="text-3xl font-extrabold text-brandDeep">Propiedades Orgánicas y Sensoriales</h2>
+                <div class="h-1 w-20 bg-brandAccent mx-auto rounded"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Nuestra fórmula combina lo mejor de la ciencia alimentaria con ingredientes 100% naturales, ofreciendo propiedades nutricionales superiores a las bebidas comerciales.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 bg-gray-50 rounded-xl border border-gray-100 shadow-sm space-y-3">
+                    <div class="text-3xl">🥛</div>
+                    <h3 class="font-bold text-lg text-brandDeep">Lactosuero Bovino</h3>
+                    <p class="text-sm text-gray-600">Aporta proteínas de alta calidad (BCAAs), calcio, fósforo y vitaminas del complejo B de forma natural.</p>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-xl border border-gray-100 shadow-sm space-y-3">
+                    <div class="text-3xl">🍋</div>
+                    <h3 class="font-bold text-lg text-brandDeep">Maracuyá Real</h3>
+                    <p class="text-sm text-gray-600">Zumo natural que proporciona un sabor agridulce balanceado, aromas frutales frescos y vitamina C.</p>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-xl border border-gray-100 shadow-sm space-y-3">
+                    <div class="text-3xl">⚡</div>
+                    <h3 class="font-bold text-lg text-brandDeep">Electrólitos Activos</h3>
+                    <p class="text-sm text-gray-600">La adición controlada de sal (sodio) optimiza la retención de líquidos y repone sales minerales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formula Table Section -->
+    <section id="formula" class="py-16 px-4 bg-gray-50">
+        <div class="max-w-4xl mx-auto space-y-8">
+            <div class="text-center space-y-2">
+                <h2 class="text-3xl font-extrabold text-brandDeep">Fórmula Estandarizada</h2>
+                <p class="text-sm text-gray-500">Composición exacta para un envase individual de 330 ml</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden border border-gray-200">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-brandDeep text-white">
+                            <th class="p-4 font-bold text-sm">Ingrediente</th>
+                            <th class="p-4 font-bold text-sm">Proveedor / Origen</th>
+                            <th class="p-4 font-bold text-sm">Cantidad</th>
+                            <th class="p-4 font-bold text-sm text-right">Porcentaje</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200 text-sm">
+                        <tr>
+                            <td class="p-4 font-semibold text-gray-800">Lactosuero bovino</td>
+                            <td class="p-4">Kilo Alimentos</td>
+                            <td class="p-4">260 ml</td>
+                            <td class="p-4 text-right font-semibold text-brandAccent">78.8%</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="p-4 font-semibold text-gray-800">Pulpa de maracuyá</td>
+                            <td class="p-4">Y y J local</td>
+                            <td class="p-4">50 ml</td>
+                            <td class="p-4 text-right font-semibold text-brandAccent">15.1%</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-semibold text-gray-800">Azúcar blanca</td>
+                            <td class="p-4">Y y J local</td>
+                            <td class="p-4">18 g</td>
+                            <td class="p-4 text-right font-semibold text-brandAccent">5.5%</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="p-4 font-semibold text-gray-800">Sal (Cloruro de Sodio)</td>
+                            <td class="p-4">Y y J local</td>
+                            <td class="p-4">2 g</td>
+                            <td class="p-4 text-right font-semibold text-brandAccent">0.6%</td>
+                        </tr>
+                        <tr class="bg-orange-50 font-bold text-brandDeep">
+                            <td class="p-4">TOTAL</td>
+                            <td class="p-4">-</td>
+                            <td class="p-4">330 ml</td>
+                            <td class="p-4 text-right">100%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eco Impact Section -->
+    <section id="impacto" class="py-16 px-4 bg-white">
+        <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="text-brandAccent font-bold text-sm tracking-widest uppercase">Compromiso Verde</span>
+                <h2 class="text-3xl font-extrabold text-brandDeep">Un Proyecto Con Impacto Real</h2>
+                <div class="h-1 w-16 bg-brandAccent rounded"></div>
+                <p class="text-gray-600 leading-relaxed">
+                    Sotaquirá es reconocido como la cuna del Queso Paipa, pero la producción masiva de queso genera toneladas de lactosuero. Tradicionalmente, el 90% de este suero es desechado en ríos y quebradas locales, causando un desastre ecológico severo.
+                </p>
+                <div class="bg-green-50 border-l-4 border-emerald-500 p-4 rounded-r-lg">
+                    <p class="text-sm text-emerald-800 font-semibold">
+                        ♻️ Al elegir Hidralac-Whey, apoyas la economía circular local, reduces el desperdicio industrial lácteo y fomentas el uso de envases PET 100% reciclables en Boyacá.
+                    </p>
+                </div>
+            </div>
+            <div class="bg-gradient-to-br from-orange-100 to-yellow-50 p-8 rounded-3xl border border-orange-200 shadow-inner flex flex-col items-center justify-center text-center space-y-4">
+                <span class="text-5xl">🌍</span>
+                <h3 class="font-bold text-xl text-brandDeep">Economía Circular</h3>
+                <p class="text-sm text-gray-600 max-w-xs">
+                    Reutilizamos de manera segura el lactosuero bovino procesado, purificándolo mediante pasteurización a 72°C para ofrecerte un producto inocuo de alta calidad.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Group Section -->
+    <section id="equipo" class="py-16 px-4 bg-gray-50">
+        <div class="max-w-4xl mx-auto text-center space-y-8">
+            <div class="space-y-2">
+                <h2 class="text-3xl font-extrabold text-brandDeep">Grupo Emprendedor</h2>
+                <p class="text-sm text-gray-500">Estudiantes de Agroindustria Alimentaria</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
+                    <div class="w-12 h-12 bg-orange-100 text-brandAccent rounded-full flex items-center justify-center mx-auto mb-2 text-lg font-bold">CR</div>
+                    <p class="text-xs font-bold text-gray-800">Carlos Andrés Rodríguez B.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
+                    <div class="w-12 h-12 bg-orange-100 text-brandAccent rounded-full flex items-center justify-center mx-auto mb-2 text-lg font-bold">JH</div>
+                    <p class="text-xs font-bold text-gray-800">Juan Fernando Hernández C.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
+                    <div class="w-12 h-12 bg-orange-100 text-brandAccent rounded-full flex items-center justify-center mx-auto mb-2 text-lg font-bold">MS</div>
+                    <p class="text-xs font-bold text-gray-800">Miguel Ángel Salamanca A.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
+                    <div class="w-12 h-12 bg-orange-100 text-brandAccent rounded-full flex items-center justify-center mx-auto mb-2 text-lg font-bold">NP</div>
+                    <p class="text-xs font-bold text-gray-800">Nicolás Julián Pire G.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
+                    <div class="w-12 h-12 bg-orange-100 text-brandAccent rounded-full flex items-center justify-center mx-auto mb-2 text-lg font-bold">YC</div>
+                    <p class="text-xs font-bold text-gray-800">Yhonatan Julián Castro B.</p>
+                </div>
+            </div>
+
+            <p class="text-xs text-gray-500 pt-4">
+                Requisito técnico para optar por el título en Procesamiento y Conservación de Alimentos por la <b>I.E.T. Pablo VI</b> y Técnico en Agroindustria Alimentaria otorgado por <b>SENA CEDEAGRO Duitama</b>.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact & Purchase Section -->
+    <section id="contacto" class="py-16 px-4 bg-brandDeep text-white">
+        <div class="max-w-4xl mx-auto text-center space-y-8">
+            <div class="space-y-4">
+                <h2 class="text-3xl font-black">¡Adquiere tu Hidralac hoy!</h2>
+                <p class="text-gray-300 max-w-xl mx-auto">
+                    Apoya el emprendimiento local y experimenta una hidratación sana y balanceada elaborada bajo estrictas normas de higiene y pasteurización.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 text-left max-w-2xl mx-auto text-gray-800">
+                <div class="bg-white p-6 rounded-2xl shadow-lg space-y-4">
+                    <h3 class="font-bold text-lg text-brandDeep">📍 Punto de Venta Físico</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        <b>Planta Frulac</b><br>
+                        Institución Educativa Técnica Pablo VI<br>
+                        Calle 6 # 6-03, Municipio de Sotaquirá, Boyacá<br>
+                        Teléfono de contacto: <b>316 5087952</b>
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-lg space-y-4">
+                    <h3 class="font-bold text-lg text-brandDeep">📱 Redes Sociales</h3>
+                    <p class="text-sm text-gray-600">
+                        Hacemos entregas a pedido directo de la comunidad sotaquireña, gimnasios y centros de salud locales. Escríbenos por:
+                    </p>
+                    <div class="flex flex-wrap gap-2 text-xs font-bold">
+                        <span class="bg-emerald-100 text-emerald-800 px-3 py-1 rounded">WhatsApp</span>
+                        <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded">Instagram</span>
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded">Facebook</span>
+                        <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded">TikTok</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-500 py-8 text-center text-xs border-t border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 space-y-2">
+            <p>© 2026 Grupo Emprendedor Hidralac. Todos los derechos reservados.</p>
+            <p>Sotaquirá, Boyacá, Colombia - SENA CEDEAGRO Agroindustria Alimentaria.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
